@@ -1,0 +1,5 @@
+Python makes automation easy.
+VS Code is my editor.
+Handling errors is important.
+Files can be tricky at first.
+Practice makes perfect every day.
